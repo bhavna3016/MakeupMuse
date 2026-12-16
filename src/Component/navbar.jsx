@@ -77,7 +77,7 @@ export const Navbar = () => {
             </span>
 
             <span className="truncate text-base font-semibold tracking-[1px] sm:text-xl sm:tracking-[2px] md:text-2xl lg:text-[27px] lg:tracking-[3px]">
-              MakeupMuse
+              MakeupMuse By Bhavna
             </span>
           </Link>
 
